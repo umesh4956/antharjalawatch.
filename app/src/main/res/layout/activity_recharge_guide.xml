@@ -1,0 +1,74 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F0F4F8">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <!--  Header  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#1B5E20" android:padding="20dp" android:gravity="center" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌿 Borewell Recharge Guide" android:textSize="22sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DIY steps to restore groundwater levels" android:textSize="13sp" android:textColor="#C8E6C9" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+        <!--  What is Recharge Box  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#E8F5E9" android:padding="16dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💡 What is Borewell Recharge?" android:textSize="15sp" android:textStyle="bold" android:textColor="#1B5E20" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Borewell recharge is the process of directing rainwater or surface water back into the ground to replenish the water table. It helps reverse the effects of over-extraction and ensures long-term water availability for your community." android:textSize="13sp" android:textColor="#424242" android:lineSpacingMultiplier="1.5"/>
+        </LinearLayout>
+        <!--  Step 1  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="16dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                <TextView android:layout_width="36dp" android:layout_height="36dp" android:text="1" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#2E7D32" android:gravity="center"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Build a Recharge Pit" android:textSize="16sp" android:textStyle="bold" android:textColor="#212121" android:layout_gravity="center_vertical"/>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dig a pit (2m x 2m x 2m) near your borewell. Fill it with layers of gravel, sand, and stones. This pit collects rainwater and slowly filters it into the ground." android:textSize="13sp" android:textColor="#424242" android:lineSpacingMultiplier="1.5" android:layout_marginBottom="10dp"/>
+            <!--  Diagram Box  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#F1F8E9" android:padding="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📐 Structure (Top to Bottom):" android:textSize="12sp" android:textStyle="bold" android:textColor="#33691E" android:layout_marginBottom="6dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="▓▓▓▓▓▓▓▓▓▓▓ Coarse Gravel (30cm)" android:textSize="12sp" android:textColor="#33691E" android:fontFamily="monospace"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="░░░░░░░░░░░ Sand Layer (30cm)" android:textSize="12sp" android:textColor="#558B2F" android:fontFamily="monospace"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="▒▒▒▒▒▒▒▒▒▒▒ Broken Stones (40cm)" android:textSize="12sp" android:textColor="#689F38" android:fontFamily="monospace"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="▓▓▓▓▓▓▓▓▓▓▓ Gravel Again (30cm)" android:textSize="12sp" android:textColor="#33691E" android:fontFamily="monospace"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="~~~~~~~~~~~ Water Seeps Down ↓" android:textSize="12sp" android:textColor="#1565C0" android:fontFamily="monospace"/>
+            </LinearLayout>
+        </LinearLayout>
+        <!--  Step 2  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="16dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                <TextView android:layout_width="36dp" android:layout_height="36dp" android:text="2" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#1565C0" android:gravity="center"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Rooftop Rainwater Harvesting" android:textSize="16sp" android:textStyle="bold" android:textColor="#212121" android:layout_gravity="center_vertical"/>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Connect your rooftop drainage pipes to a collection tank. Filter the water through mesh and sand before directing it into the recharge pit or borewell casing." android:textSize="13sp" android:textColor="#424242" android:lineSpacingMultiplier="1.5" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#E3F2FD" android:padding="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🏠 Flow: Roof → Pipe → Filter → Pit → Ground" android:textSize="12sp" android:textStyle="bold" android:textColor="#0D47A1" android:layout_marginBottom="6dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="• Use 4 inch PVC pipes for drainage\n• Install a mesh filter at entry point\n• First 10 minutes of rain — divert away\n• Only clean water enters the recharge pit" android:textSize="12sp" android:textColor="#1565C0" android:lineSpacingMultiplier="1.6"/>
+            </LinearLayout>
+        </LinearLayout>
+        <!--  Step 3  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="16dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                <TextView android:layout_width="36dp" android:layout_height="36dp" android:text="3" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#E65100" android:gravity="center"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Farm Bund / Check Dam Method" android:textSize="16sp" android:textStyle="bold" android:textColor="#212121" android:layout_gravity="center_vertical"/>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="For farmers — build small earthen bunds (barriers) across water flow channels on your farm. This slows water runoff and allows it to seep into the ground near your borewell." android:textSize="13sp" android:textColor="#424242" android:lineSpacingMultiplier="1.5" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FBE9E7" android:padding="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🌾 Materials needed:" android:textSize="12sp" android:textStyle="bold" android:textColor="#BF360C" android:layout_marginBottom="6dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="• Earth / soil for bund construction\n• Stones to strengthen bund edges\n• Cost: Nearly free using local material\n• Height: 30-60cm is enough" android:textSize="12sp" android:textColor="#E64A19" android:lineSpacingMultiplier="1.6"/>
+            </LinearLayout>
+        </LinearLayout>
+        <!--  Step 4  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="16dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                <TextView android:layout_width="36dp" android:layout_height="36dp" android:text="4" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#6A1B9A" android:gravity="center"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Direct Borewell Recharge" android:textSize="16sp" android:textStyle="bold" android:textColor="#212121" android:layout_gravity="center_vertical"/>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Connect a filtered rainwater pipe directly into the borewell casing. Water goes directly into the aquifer. This is the most effective method but requires proper filtration to avoid contamination." android:textSize="13sp" android:textColor="#424242" android:lineSpacingMultiplier="1.5" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#F3E5F5" android:padding="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="⚠️ Important precautions:" android:textSize="12sp" android:textStyle="bold" android:textColor="#6A1B9A" android:layout_marginBottom="6dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="• Always filter water before recharging\n• Use double mesh + sand + charcoal filter\n• Clean filter every 3 months\n• Do NOT allow surface runoff to enter directly" android:textSize="12sp" android:textColor="#7B1FA2" android:lineSpacingMultiplier="1.6"/>
+            </LinearLayout>
+        </LinearLayout>
+        <!--  Best Practices Card  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#E8F5E9" android:padding="16dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✅ Best Practices" android:textSize="15sp" android:textStyle="bold" android:textColor="#1B5E20" android:layout_marginBottom="10dp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🌧️ Start recharging at beginning of monsoon season\n\n💧 Reduce borewell usage during summer months\n\n🤝 Coordinate with neighbours — community recharge is more effective\n\n📊 Log borewell yield monthly in this app to track improvement\n\n🌱 Plant trees near borewell area to improve soil water retention" android:textSize="13sp" android:textColor="#2E7D32" android:lineSpacingMultiplier="1.6"/>
+        </LinearLayout>
+        <!--  Back Button  -->
+        <Button android:id="@+id/btnBack" android:layout_width="match_parent" android:layout_height="52dp" android:text="← Back to Home" android:textSize="15sp" android:textColor="#FFFFFF" android:backgroundTint="#1B5E20" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="24dp"/>
+    </LinearLayout>
+</ScrollView>

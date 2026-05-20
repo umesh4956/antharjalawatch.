@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="16dp" android:layout_marginBottom="12dp" android:elevation="2dp">
+    <!--  Top Row: Number + Status  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+        <TextView android:id="@+id/tvItemNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="#1" android:textSize="18sp" android:textStyle="bold" android:textColor="#1565C0" android:layout_weight="1"/>
+        <TextView android:id="@+id/tvItemStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🟢 Active" android:textSize="13sp" android:textStyle="bold" android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="4dp" android:paddingBottom="4dp"/>
+    </LinearLayout>
+    <!--  Location  -->
+    <TextView android:id="@+id/tvItemLocation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📍 Location" android:textSize="16sp" android:textStyle="bold" android:textColor="#212121" android:layout_marginBottom="6dp"/>
+    <!--  Owner  -->
+    <TextView android:id="@+id/tvItemOwner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👤 Owner" android:textSize="14sp" android:textColor="#424242" android:layout_marginBottom="6dp"/>
+    <!--  Divider  -->
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE" android:layout_marginBottom="8dp"/>
+    <!--  Depth + Year Row  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+        <TextView android:id="@+id/tvItemDepth" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="⬇️ Depth: 200 ft" android:textSize="13sp" android:textColor="#616161"/>
+        <TextView android:id="@+id/tvItemYear" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📅 Year: 2020" android:textSize="13sp" android:textColor="#616161"/>
+    </LinearLayout>
+    <!--  Yield  -->
+    <TextView android:id="@+id/tvItemYield" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💧 Yield: 2 in/hr" android:textSize="13sp" android:textColor="#616161" android:layout_marginBottom="6dp"/>
+    <!--  Notes (hidden if empty)  -->
+    <TextView android:id="@+id/tvItemNotes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:textColor="#9E9E9E" android:visibility="gone"/>
+</LinearLayout>
